@@ -27,13 +27,5 @@ Vynciro notes are stored as standard .md (Markdown) files. Upon opening them, it
 I derived the name from the Latin word for "bind", *vincire*, which is directly relevant to the project's goal.
 
 ## Human-made?
-Yep, by ME! **As of right now, no AI was used in the development of this project.**
-
-**Possible** future uses for AI:
-- Feedback
-- Debugging
-- Marketing
-- Research
-- Ideas
-- Porting to other devices
-- Security verification
+Yep, by ME! **As of right now, no AI code was used in the development of this project.**\
+<sub>AI may be used during development for debugging, research, etc., but AI code on the platform will be restricted.</sub>
