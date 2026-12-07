@@ -16,10 +16,12 @@ You then bind a phrase in your note by clicking the button in the toolbar, which
 Following our example, you'd locate "Spain trip", then type in your phrase or result. For example, "Visit Madrid" if the Spain trip condition is true. You can then repeat this with another condition, for example, if Spain trip is false (not going to Spain), then "go on holiday" could be displayed. 
 
 ## How it's stored:
-Vynciro notes are stored as standard .md (Markdown) files. Upon opening them, it might look slightly different to normal .md files, featuring Vynciro's custom syntax for binding, as shown below.
+Vynciro notes are stored as standard .md (Markdown) files on your device. Upon opening them, it might look slightly different to normal .md files, featuring Vynciro's custom syntax for binding, as shown below.
 ```
 <bnd:"Spain trip"=false> Visit Madrid </bnd>
 ```
+### Cloud storage? 
+Possibly, but not yet. 
 
 ## The name:
 I derived the name from the Latin word for "bind", *vincire*, which is directly relevant to the project's goal.
