@@ -30,5 +30,5 @@ I derived the name from the Latin word for "bind", *vincire*, which is directly 
 I designed the UI entirely myself, with no use of AI tools. I was inspired by the clean design of other notes apps and opted for a similar layout.
 
 ## Human-made?
-Yep, by ME! **As of right now, no AI code was used in the development of this project.**\
-<sub>AI may be used during development for debugging, research, etc., but AI code on the platform will be minimised.</sub>
+Yep, by ME!
+AI *was* lightly used for things like config file verification, cross-platform building, debugging, etc. None of the project's main code or UI is AI-generated.
