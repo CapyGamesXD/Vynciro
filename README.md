@@ -31,4 +31,4 @@ I designed the UI entirely myself, with no use of AI tools. I was inspired by th
 
 ## Human-made?
 Yep, by ME!
-AI *was* lightly used for things like config file verification, cross-platform building, debugging, etc. None of the project's main code or UI is AI-generated.
+AI *was* lightly used for things like Tauri setup and config, cross-platform weirdness, debugging, security verification, etc. **None of the project's main code or UI is AI-generated.**
