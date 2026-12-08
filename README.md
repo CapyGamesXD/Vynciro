@@ -16,10 +16,11 @@ You then bind an item in your list by clicking the button in the toolbar, which 
 Following our example, you'd locate "Trip to France" and "Scuba diving", then type in your phrase or result. For example, "Scuba diving in France". If the Trip to France condition and the Scuba diving condition is true, it will display "Scuba diving in France" as a valid item in the list. You can then repeat this with another condition, for example, if Scuba diving is false, then "Find something to do in France" could be displayed. 
 
 ## How it's stored:
-Vynciro notes are stored in an on-device database [AceBase](https://github.com/appy-one/acebase). Upon opening them, it might look slightly different to normal .md files, featuring Vynciro's custom syntax for binding, as shown below.
+Vynciro notes are stored in an on-device database [AceBase](https://github.com/appy-one/acebase), alongside their conditions. 
+Conditions apply globally, meaning that every note referencing a condition will change with that condition.
 
 ### Cloud storage? 
-Possibly, but not yet. 
+Possibly, but for now local-first due to security concerns, funding, and legal issues.
 
 ## The name:
 I derived the name from the Latin word for "bind", *vincire*, which is directly relevant to the project's goal.
@@ -28,6 +29,6 @@ I derived the name from the Latin word for "bind", *vincire*, which is directly 
 I designed the UI entirely myself, with no use of AI tools. I was inspired by the clean design of other notes apps and opted for a similar layout.
 
 ## Human-made?
-Yep, by ME!
-AI *was* lightly used for things like Tauri setup and config, cross-platform weirdness, debugging, code review, etc. **None of the project's main app code or UI is AI-generated.**
+Yep, by ME! I wrote this README too (hi!) 
+AI *was* lightly used for things like Tauri setup and config, cross-platform weirdness, debugging, code review, etc., but **NONE of the project's main app code or UI is AI-generated; all main code is hand-made.**
 In summary, I do all the important stuff, AI helps with the boring/monotonous/repetitive setup stuff.
