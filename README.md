@@ -30,5 +30,5 @@ I designed the UI entirely myself, with no use of AI tools. I was inspired by th
 
 ## Human-made?
 Yep, by ME! I wrote this README too (hi!) 
-AI *was* lightly used for things like Tauri setup and config, cross-platform weirdness, debugging, code review, etc., but **NONE of the project's main app code or UI is AI-generated; all main code is hand-made.**
+AI *was* lightly used for things like Tauri setup and config, commit messages (README mostly), debugging, code review, etc., but **NONE of the project's main app code or UI is AI-generated; all main code is hand-made.**
 In summary, I do all the important stuff, AI helps with the boring/monotonous/repetitive setup stuff.
