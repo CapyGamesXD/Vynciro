@@ -19,6 +19,12 @@ Following our example, you'd locate "Trip to France" and "Scuba diving", then ty
 Vynciro notes are stored in an on-device database [AceBase](https://github.com/appy-one/acebase), alongside their conditions. 
 Conditions apply globally, meaning that every note referencing a condition will change with that condition.
 
+In the program, each list and item form a list of JSON objects.
+Below is a demo of one object:
+```
+{ id: "12345", name: "Bucket List", items: [{ name: "Scuba Diving", requirements: {paris_trip: false, scuba: true}}, { name: "Paris Diving", requirements: {paris_trip: true, scuba: true}}]}
+```
+
 ### Cloud storage? 
 Possibly, but for now local-first due to security concerns, funding, and potential legal issues.
 
