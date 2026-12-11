@@ -34,7 +34,7 @@ I derived the name from the Latin word for "bind", *vincire*, which is directly 
 ## UI design/inspiration
 I designed the UI entirely myself, with no use of AI tools. I was inspired by the clean design of other notes apps and opted for a similar layout.
 
-# Release date?
+## Release date?
 I aim to release the first version in a few days, but development is a bit slow at the moment!
 
 ## Human-made?
