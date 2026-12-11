@@ -25,7 +25,7 @@ Below is a demo of one object:
 { id: "12345", name: "Bucket List", items: [{ name: "Scuba Diving", requirements: {paris_trip: false, scuba: true}}, { name: "Paris Diving", requirements: {paris_trip: true, scuba: true}}]}
 ```
 
-### Cloud storage? 
+## Cloud storage? 
 Possibly, but for now local-first due to security concerns, funding, and potential legal issues. 😅
 
 ## The name:
