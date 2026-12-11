@@ -26,7 +26,7 @@ Below is a demo of one object:
 ```
 
 ### Cloud storage? 
-Possibly, but for now local-first due to security concerns, funding, and potential legal issues.
+Possibly, but for now local-first due to security concerns, funding, and potential legal issues. 😅
 
 ## The name:
 I derived the name from the Latin word for "bind", *vincire*, which is directly relevant to the project's goal.
